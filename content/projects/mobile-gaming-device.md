@@ -77,6 +77,6 @@ If I were to continue working on the project, I think nailing the buttons and ge
 
 After this project, I ended up being the Undergraduate Teaching Fellow for this course for the next few years. I was able to see many more exciting projects and help others through the iterative design process.
 
-What do you think? Let me know at chase@chase-mortensen.dev.
+What do you think? Let me know at chase.mortensen3@gmail.com.
 
 Chase

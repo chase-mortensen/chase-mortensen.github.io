@@ -4,9 +4,9 @@ publishdate: 2021-04-14
 lastmod: 2021-04-14
 slug: "faceoverlay"
 description: "FaceOverlay is an educational tool for machine learning."
-keywords: ["faceoverlay", "machine learning", "ml", "data science", "JS"]
+keywords: ["faceoverlay", "machine learning", "ml", "data science", "UX/UI", "javascript", "human-centered-design"]
 draft: false
-tags: ["machine-learning", "data-science", "user-experience", "user-interface", "javascript", "human-centered-design"]
+tags: ["machine-learning", "data-science", "UX/UI", "javascript", "human-centered-design"]
 math: false
 toc: true
 ---
@@ -51,7 +51,7 @@ We conducted an exploratory classroom study where we had an instructor walk thro
 
 This is a link to the [first iteration](https://augnitionlab.github.io/FaceOverlay_Publish/HTML/DataNarrative.html) of the project that I worked on with other members of Dr. Bai's lab. Our [paper](https://zhenbai.io/wp-content/uploads/2020/11/SmileyCluster_IDC20.pdf) was published in Interaction Design and Children (IDC) 2020. The findings in the paper are promising - participants improved on all six questions in our pre/post evaluation. If you are interested, I would suggest checking out the paper for more specific findings and details.
 
-What do you think? Let me know at chase@chase-mortensen.dev.
+What do you think? Let me know at chase.mortensen3@gmail.com.
 
 Chase
 

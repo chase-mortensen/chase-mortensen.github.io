@@ -94,7 +94,7 @@ State 6 is when the profile card is visible and the user is able to edit their p
 
 I am really excited about this project and I think it could be a useful tool for users to better manage their schedules. I think the main next steps would be doing some user testing (maybe a wizard-of-oz test?) and getting feedback. Obviously, the layout and flow makes sense to me since I am the one that designed it. I think the most important thing at this point is getting it in front of some potential users and gaining some new insights to hopefully get out ahead of any UX/UI weak areas.
 
-What do you think? Let me know at chase@chase-mortensen.dev.
+What do you think? Let me know at chase.mortensen3@gmail.com.
 
 Chase
 
