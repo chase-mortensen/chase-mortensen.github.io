@@ -23,7 +23,7 @@ If you look through the Git documentation, you'll find tons of commands and opti
 
 I'm still not a Git expert, but using a Git client has made it possible for me to collaborate with others and contribute to projects without all the headache of dealing with the CLI tool. I have really liked using [Tower](https://www.git-tower.com/mac) (it has a nice free trial), but there are other popular Git clients available, like [GitKraken](https://www.gitkraken.com/). Regardless of the tool you use, being able to visualize commits and project history is much easier in a Git client.
 
-What do you think? Let me know at chase@chase-mortensen.dev.
+What do you think? Let me know at chase.mortensen3@gmail.com.
 
 Chase
 

@@ -15,6 +15,6 @@ I discovered a new site called [Elevator Saga](https://play.elevatorsaga.com/) w
 
 I am going to be working through each of these levels and sharing how I tackle each challenge. By the end, I'm hoping to have a decent working elevator program. If you're interested in writing your own program, you can find the API documentation [here](https://play.elevatorsaga.com/documentation.html#docs).
 
-What do you think? Let me know at chase@chase-mortensen.dev.
+What do you think? Let me know at chase.mortensen3@gmail.com.
 
 Chase

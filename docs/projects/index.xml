@@ -7,7 +7,16 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>© {year}</copyright>
-    <lastBuildDate>Mon, 21 Jun 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://chase-mortensen.github.io/projects/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 18 Aug 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://chase-mortensen.github.io/projects/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Divide-And-Conquer Tutor</title>
+      <link>https://chase-mortensen.github.io/projects/divide-and-conquer/</link>
+      <pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://chase-mortensen.github.io/projects/divide-and-conquer/</guid>
+      <description>Background While taking an Advanced Algorithms course, I realized students often struggle to solve divide-and-conquer solutions. In some cases, students may jump straight to coding before solving the problem. In that class, we used an educational technology which has scaffolds to assist in solving some problems, like dynamic programming. However, there wasn&amp;rsquo;t as much scaffolding for divide-and-conquer problems. This project addresses this gap by guiding learners through the pre-coding phase of divide-and-conquer problem-solving using AI-driven scaffolding.</description>
+    </item>
+    
     <item>
       <title>Task List</title>
       <link>https://chase-mortensen.github.io/projects/task-list/</link>
@@ -15,7 +24,7 @@
       
       <guid>https://chase-mortensen.github.io/projects/task-list/</guid>
       <description>Current Project This project (code here) began as a simple to-do app. The user can add, edit, delete, and mark tasks as complete, as well as filter the list by pending, complete, or all tasks. It isn&amp;rsquo;t fully functional, but you can see a demo here. This project was built in Vue.js and is currently styled using vuetify. It is currently hosted using Firebase.
- Current Version ↑   What Next?</description>
+Current Version ↑ What Next? As I&amp;rsquo;ve thought about this fairly standard project, I&amp;rsquo;ve realized it doesn&amp;rsquo;t have many interesting advantages over a standard paper to-do list.</description>
     </item>
     
     <item>
@@ -35,7 +44,7 @@ For my final project in the course, I wanted to make a mobile gaming device. I l
       
       <guid>https://chase-mortensen.github.io/projects/faceoverlay/</guid>
       <description>Intro FaceOverlay (also known as SmileyCluster) is an educational tool for machine learning under development in Dr. Zhen Bai&amp;rsquo;s lab at the University of Rochester. I was able to work on the project through an NSF-funded internship over the summer of 2019. Dr. Bai and her lab were amazing to work with and I learned a lot about iterative design and experiment design through that experience.
- UR&amp;rsquo;s Rush Rhees Library ↑   Chernoff Faces Chernoff Faces are a tool for visualizing multivariate data.</description>
+UR&amp;rsquo;s Rush Rhees Library ↑ Chernoff Faces Chernoff Faces are a tool for visualizing multivariate data.</description>
     </item>
     
   </channel>

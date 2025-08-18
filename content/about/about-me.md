@@ -55,6 +55,6 @@ I built this site using [Hugo](https://gohugo.io/), which is an open-source stat
 
 This site is a work in progress and will contain more information about me and my projects soon. Stay tuned!
 
-My email is chase@chase-mortensen.dev and this is a link to my [current resume](https://docs.google.com/document/d/1gkz9kz9-ugiBM0kcGmHaRdeoZJDfPU75ycJA8P3ee7E/edit?usp=sharing). If you would like to introduce yourself, please reach out - thanks! 🙌
+My email is chase.mortensen3@gmail.com and this is a link to my [current resume](https://docs.google.com/document/d/13QDU7k8KTfX2Y20OvNP1KNNSaU9YMtoTVrAC3VBVbJA/edit?usp=sharing). If you would like to introduce yourself, please reach out - thanks! 🙌
 
 Chase

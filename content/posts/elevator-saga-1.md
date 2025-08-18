@@ -98,6 +98,6 @@ All right, let's try our button-smashing technique one more time. I'm just going
 
 Okay, that may or may not work for you - it kind of seems like I'm hitting the limit of the button mashing technique. It failed on my first attempt, though. In the next post, I'll try out a new technique and start using different functions and events to hopefully make it more efficient.
 
-What do you think? Let me know at chase@chase-mortensen.dev.
+What do you think? Let me know at chase.mortensen3@gmail.com.
 
 Chase

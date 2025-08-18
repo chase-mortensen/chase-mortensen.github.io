@@ -14,7 +14,7 @@
       <pubDate>Wed, 29 Jun 2022 00:00:00 +0000</pubDate>
       
       <guid>https://chase-mortensen.github.io/posts/elevator-saga-1/</guid>
-      <description>-- Challenge 1 Transport 15 people in 60 seconds or less (1 elevator, 3 floors) I&amp;rsquo;m going to start with a very basic algorithm and hopefully progress to something that resembles real-life elevator behavior.
+      <description>Challenge 1 Transport 15 people in 60 seconds or less (1 elevator, 3 floors) I&amp;rsquo;m going to start with a very basic algorithm and hopefully progress to something that resembles real-life elevator behavior.
 In order to move the elevator, I need the goToFloor function (see the documentation here). I&amp;rsquo;m going to start out by making an elevator that successively moves from the ground floor to the next floor and goes back to the ground floor when it reaches the top floor (Buddy the Elf-style).</description>
     </item>
     
@@ -34,7 +34,7 @@ I am going to be working through each of these levels and sharing how I tackle e
       <pubDate>Mon, 06 Jun 2022 00:00:00 +0000</pubDate>
       
       <guid>https://chase-mortensen.github.io/posts/git-tower/</guid>
-      <description>Your browser does not support the video tag.  I didn&amp;rsquo;t start programming until college. When I first started, it was a lot to take in. The number of languages and technologies seemed innumerable (I think it feels even more so that way now).
+      <description>Your browser does not support the video tag. I didn&amp;rsquo;t start programming until college. When I first started, it was a lot to take in. The number of languages and technologies seemed innumerable (I think it feels even more so that way now).
 Arguably, one of the most confusing technologies to learn was Git, which is a version control tool. It&amp;rsquo;s really an amazing tool - it allows users to track changes in files and collaborate with other users.</description>
     </item>
     
@@ -45,7 +45,7 @@ Arguably, one of the most confusing technologies to learn was Git, which is a ve
       
       <guid>https://chase-mortensen.github.io/posts/web-vitals/</guid>
       <description>This post is an introduction to the Web Vitals initiative from Google and why Web Vitals matter for your sites. Most of the content is summarized from Google’s articles on Web Vitals [1] and there are links throughout this article for further reading.
-Part 1: What are Web Vitals and why do they matter? Your browser does not support the video tag.  Web Vitals are site metrics that measure some critical pillars of user experience.</description>
+Part 1: What are Web Vitals and why do they matter? Your browser does not support the video tag. Web Vitals are site metrics that measure some critical pillars of user experience.</description>
     </item>
     
   </channel>
